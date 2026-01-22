@@ -110,7 +110,7 @@ export const generateOperation: INodeProperties[] = [
 		displayName: 'Convert To',
 		name: 'convertTo',
 		type: 'options',
-		default: 'pdf',
+		default: '',
 		description: 'Optional: Convert the document to another format',
 		displayOptions: {
 			show: {
@@ -119,6 +119,10 @@ export const generateOperation: INodeProperties[] = [
 			},
 		},
 		options: [
+			{
+				name: 'Default (No Conversion)',
+				value: '',
+			},
 			{
 				name: 'DOCX',
 				value: 'docx',

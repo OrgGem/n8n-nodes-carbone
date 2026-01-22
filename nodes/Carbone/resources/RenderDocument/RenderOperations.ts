@@ -51,7 +51,7 @@ export class RenderOperations {
 			templateBase64 = this.getNodeParameter('templateBase64', i) as string;
 		}
 		let data = this.getNodeParameter('data', i);
-		const convertTo = this.getNodeParameter('convertTo', i, 'pdf') as string;
+		const convertTo = this.getNodeParameter('convertTo', i, '') as string;
 		const download = this.getNodeParameter('download', i, false) as boolean;
 		const additionalOptions = this.getNodeParameter('generateAdditionalOptions', i, {}) as GenerateOptions;
 
